@@ -4,7 +4,6 @@ The goal is to completely remove the UI in JMM Server and replace it with a WebU
 
 ## Milestone 0.2
 * Login page serving two functions
-    * New user signup – user creates a “JMM Account”
     * Normal login for existing users
 * Dashboard that display some basic information about your collection
     * Command workers
